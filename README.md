@@ -1,8 +1,9 @@
-# Guptchar v6.0 — Zero-Server Encrypted Mesh Messenger
+# Guptchar v6.5 — Zero-Server Encrypted Mesh Messenger
 
 An offline-first, zero-server, end-to-end encrypted (E2EE) mesh messenger designed for low-connectivity and disaster-resilient environments.
 
 **Live Web Demo:** [https://rahulrajvedi.github.io/guptchar-mesh/](https://rahulrajvedi.github.io/guptchar-mesh/)
+**Direct Android APK (BLE Mesh):** https://rahulrajvedi.github.io/guptchar-mesh/guptchar-ble.apk
 
 ---
 
